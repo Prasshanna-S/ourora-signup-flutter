@@ -24,7 +24,7 @@ class BackgroundScaffold extends StatelessWidget {
           Container(color: AppColors.darkOverlay),
           Container(color: AppColors.barrierOverlay),
           child,
-          if (overlay != null) overlay!,
+          ?overlay,
         ],
       ),
     );
